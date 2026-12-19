@@ -1,4 +1,4 @@
-# Testing automatic Jenkins build
+# Testing automatic Jenkins builds
 import unittest
 
 # Application code
